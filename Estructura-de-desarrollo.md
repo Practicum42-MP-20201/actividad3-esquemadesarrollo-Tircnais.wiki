@@ -1,4 +1,3 @@
-# Estructura de desarrollo
 ## Propuesta realizada
 
 ![solucion_Propuesta](https://github.com/Practicum42-MP-20201/actividad3-esquemadesarrollo-Tircnais/blob/master/solucion-propuesta.PNG)
