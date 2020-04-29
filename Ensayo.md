@@ -10,13 +10,11 @@
 
 ## Descripción Breve
 
-```
-Contagio De repente, sin saber cuál es su origen, aunque todo hace sospechar que comienza con el viaje de una norteamericana a un casino de Hong Kong, un virus mortal comienza a propagarse por todo el mundo. En pocos días, la enfermedad empieza a diezmar a la población. El contagio se produce por mero contacto entre los seres humanos. Un thriller realista y sin efectos especiales sobre los efectos de una epidemia. Contagio Critica La verdad es que no había mucha fe puesta en esta película por varios motivos...
-```
-
-[Disponible aquí](magnet:?xt=urn:btih:00A54868BB69FAF5113BFC09309FEEC08F855C7F&dn=Contagion.2011.lati.mp4&tr=udp%3a%2f%2ftracker.leechers-paradise.org%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.coppersurfer.tk%3a6969%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=udp%3a%2f%2ftracker.pirateparty.gr%3a6969)
+Contagio De repente, sin saber cuál es su origen, aunque todo hace sospechar que comienza con el viaje de una norteamericana a un casino de Hong Kong, un virus mortal comienza a propagarse por todo el mundo. En pocos días, la enfermedad empieza a diezmar a la población. El contagio se produce por mero contacto entre los seres humanos. Un thriller realista y sin efectos especiales sobre los efectos de una epidemia. Contagio Critica La verdad es que no había mucha fe puesta en esta película por varios motivos... [disponible aquí](magnet:?xt=urn:btih:00A54868BB69FAF5113BFC09309FEEC08F855C7F&dn=Contagion.2011.lati.mp4&tr=udp%3a%2f%2ftracker.leechers-paradise.org%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.coppersurfer.tk%3a6969%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=udp%3a%2f%2ftracker.pirateparty.gr%3a6969)
 
 # Ilustración
+
+:grin:
 
 ```mermaid
 graph LR
@@ -40,7 +38,7 @@ G -- aclara --> D
 IR-- termina --> C
 ```
 
-[Resumen](https://github.com/Practicum42-MP-20201/actividad3-esquemadesarrollo-Tircnais/blob/master/ensayo_contagio.PNG "Resumen ilustrado de la pelicula")
+[![Resumen](https://github.com/Practicum42-MP-20201/actividad3-esquemadesarrollo-Tircnais/blob/master/ensayo_contagio.PNG "Resumen ilustrado de la pelicula")](https://github.com/Practicum42-MP-20201/actividad3-esquemadesarrollo-Tircnais/blob/master/ensayo_contagio.PNG)
 
 ## Contribución desde mi TT
 
