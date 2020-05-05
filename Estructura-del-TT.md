@@ -1,28 +1,33 @@
 ## Visualización del esquema
 
-![indice](https://github.com/Practicum42-MP-20201/actividad3-esquemadesarrollo-Tircnais/blob/master/esquema_TT.PNG)
+[![indice](https://github.com/Practicum42-MP-20201/actividad3-esquemadesarrollo-Tircnais/blob/master/esquema_TT.PNG "Esquema de contenido")](https://github.com/Practicum42-MP-20201/actividad3-esquemadesarrollo-Tircnais/blob/master/esquema_TT.PNG)
+
+```TXT
+Imagen creada en SMARTDRAW, este permite la cargar de archivos lo cual permite actualizar la de manera más rapida. Además de que permite generar el Diagrama de GANTT en caso que se desee dar seguimiento a las actividades.
+```
+
+> [SMARTDRAW](https://www.smartdraw.com/) permite la creación múltiples organigramas bajo un periodo de prueba. Pesé a ello no hay limitantes para importar ni exportar archivos.
 
 ## Indice de contenidos
 
+**Capítulo 1 Estado del arte**
 
-**Capítulo 1** __Estado del arte__
+Investigación realizada con el fin de sustentar la validez del TT. Misma que fue documentada siguiendo la metodología de [Okoli & Schabram, 2010](https://www.researchgate.net/publication/228276975_A_Guide_to_Conducting_a_Systematic_Literature_Review_of_Information_Systems_Research)
 
-   Investigación realizada con el fin de sustentar la validez del TT. Misma que fue documentada siguiendo la metodología de [Okoli & Schabram, 2010](https://www.researchgate.net/publication/228276975_A_Guide_to_Conducting_a_Systematic_Literature_Review_of_Information_Systems_Research)
+---
 
-___
+**Capítulo 2 Planteamiento del problema**
 
-**Capítulo 2** __Planteamiento del problema__
+Todo trabajo surge con el fin de resolver un conflicto este caso no es la excepción. Teniendo como problemas la **dificultad del uso de REA** y el otro **la capacitación en competencias digitales**.
 
-   Todo trabajo surge con el fin de resolver un conflicto este caso no es la excepción. Teniendo como problemas la __dificultad del uso de REA__ y el otro __la capacitación en competencias digitales__.
+---
 
-___
+**Capítulo 3 Desarrollo del prototipo de navegación**
 
-**Capítulo 3** __Desarrollo del prototipo de navegación__
+En este se describe la solución técnica seguida para resolver la recomendación de REA a usuarios.
 
-   En este se describe la solución técnica seguida para resolver la recomendación de REA a usuarios.
+---
 
-___
+**Capítulo 4 Resultados**
 
-**Capítulo 4** __Resultados__
-
-   De momento se esta trabajando, por lo que no se puede describir los mismo o proponer métodos para su evaluación. 
+De momento se esta trabajando, por lo que no se puede describir los mismo o proponer métodos para su evaluación.
